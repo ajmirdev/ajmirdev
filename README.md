@@ -1,32 +1,56 @@
-![Taiyeba AI Banner](./taiyeba-banner.png)
 👋 Hi, I'm Ajmir Hossain
 
-🚀 Creator of Taiyeba AI
+🚀 Creator of Taiyeba AI | Independent AI Developer
 
-Welcome to my GitHub profile!
+<p align="center">
+  <img src="./taiyeba-banner.png" width="100%" alt="Taiyeba AI Banner">
+</p>Welcome to my GitHub profile! I'm an independent AI enthusiast from Bangladesh, passionate about building intelligent applications and innovative digital experiences.
 
-I'm an independent AI enthusiast from Bangladesh, focused on building AI-powered applications and innovative digital experiences.
+🤖 About Taiyeba AI
 
-🤖 About Me
+Taiyeba AI is an AI-powered assistant project designed to make everyday digital experiences smarter, easier, and more productive.
 
+Powered by Google's Gemini AI model, Taiyeba AI aims to provide an intelligent and user-friendly AI experience.
+
+✨ Features Showcase
+
+- 💬 AI-powered Chat Assistant
+- 🎙️ Voice Assistant
+- 🎨 AI Image Generation
+- 🔎 Smart Search
+- 🌍 Multilingual AI Experience
+- 📱 Android Application
+
+Feature availability may vary by app version.
+
+🧠 AI Technology
+
+- AI Model: Google Gemini
+- Platform: Android
+- Project: Taiyeba AI
+
+📥 Download Taiyeba AI
+
+Experience Taiyeba AI on Android!
+
+🚧 APK download link will be available here soon.
+
+"Download Taiyeba AI" (#)
+
+👨‍💻 About the Developer
+
+- 👤 Name: Ajmir Hossain
+- 🇧🇩 Location: Bangladesh
 - 🚀 Creator of Taiyeba AI
-- 🌍 Based in Bangladesh
 - 🧠 Interested in Artificial Intelligence
 - 💡 Passionate about technology and innovation
-- 🎯 Building smarter digital experiences
 
-🌟 My Project
-
-Taiyeba AI
-
-An AI assistant project designed to provide intelligent and helpful digital experiences.
-
-📫 Connect With Me
+🌐 Connect With Me
 
 - GitHub: "@ajmirdev" (https://github.com/ajmirdev)
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ If you like my project, don't forget to follow my GitHub profile!
 
-Ajmir Hossain | Creator of Taiyeba AI
+Built with passion by Ajmir Hossain | Creator of Taiyeba AI
