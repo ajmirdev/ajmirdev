@@ -1,4 +1,4 @@
-![Taiyeba AI Banner](taiyeba-banner.png)
+![Taiyeba AI Banner](./taiyeba-banner.png)
 👋 Hi, I'm Ajmir Hossain
 
 🚀 Creator of Taiyeba AI
