@@ -1,16 +1,31 @@
-## Hi there 👋
+👋 Hi, I'm Ajmir Hossain
 
-<!--
-**ajmirdev/ajmirdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Creator of Taiyeba AI
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an independent AI enthusiast from Bangladesh, focused on building AI-powered applications and innovative digital experiences.
+
+🤖 About Me
+
+- 🚀 Creator of Taiyeba AI
+- 🌍 Based in Bangladesh
+- 🧠 Interested in Artificial Intelligence
+- 💡 Passionate about technology and innovation
+- 🎯 Building smarter digital experiences
+
+🌟 My Project
+
+Taiyeba AI
+
+An AI assistant project designed to provide intelligent and helpful digital experiences.
+
+📫 Connect With Me
+
+- GitHub: "@ajmirdev" (https://github.com/ajmirdev)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+Ajmir Hossain | Creator of Taiyeba AI
